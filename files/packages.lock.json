@@ -10,9 +10,9 @@
   "iloader": {
     "asset": "iloader-linux-x86_64.rpm",
     "repository": "nab138/iloader",
-    "sha256": "c7ee1583586be4591ea56b3aa4685cace74fa3a17ec345986f93ff5cd5592d8f",
-    "tag": "v2.4.2",
-    "url": "https://github.com/nab138/iloader/releases/download/v2.4.2/iloader-linux-x86_64.rpm"
+    "sha256": "fbebd49317844505f52a9b1256204b7610ab91232f3cc388b913a3fb2eb31dda",
+    "tag": "v2.4.3",
+    "url": "https://github.com/nab138/iloader/releases/download/v2.4.3/iloader-linux-x86_64.rpm"
   },
   "mtkclient": {
     "commit": "5a863eece86fcaa97cb8325cf747e0aae3c307e4",
